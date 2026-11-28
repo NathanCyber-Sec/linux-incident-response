@@ -1,4 +1,4 @@
-# 🧭 Runbook: investigar um serviço com problema num servidor Linux
+# Runbook: investigar um serviço com problema num servidor Linux
 
 Montei esse roteiro depois do lab, pensando em usar em qualquer servidor que eu não conheço. A regra que eu mais quero levar: **os primeiros passos só olham, não mudam nada.**
 

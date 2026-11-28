@@ -1,4 +1,4 @@
-# 📋 Postmortem: billing-api rejeitando transações
+# Postmortem: billing-api rejeitando transações
 
 > O cenário é **fictício** (é o lab), mas eu quis treinar escrever um postmortem do jeito que as empresas fazem. Usei o formato *blameless*: o foco é em qual processo falhou, e não em quem errou.
 

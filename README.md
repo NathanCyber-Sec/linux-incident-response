@@ -1,4 +1,4 @@
-#  Linux Incident Response: a billing-api que "funcionava"
+# Linux Incident Response: a billing-api que "funcionava"
 
 Terminei o lab **[Linux Básico para DevOps](https://github.com/marialazara/linux-essentials)**, da [Maria Lazara](https://www.youtube.com/@marialazaradev), e resolvi documentar tudo do jeito que se faz num incidente de verdade.
 
@@ -50,7 +50,7 @@ docker run -it --name devops-investigation marialazaradev/linux-essentials:lates
 
 ## Créditos
 
-O cenário, a imagem Docker e o material são da **Maria Lazara** ([GitHub](https://github.com/marialazara/linux-essentials) · [YouTube](https://www.youtube.com/@marialazaradev)). Aqui é só a minha documentação do que eu fiz e aprendi. Valeu, Maria! 🙏
+O cenário, a imagem Docker e o material são da **Maria Lazara** ([GitHub](https://github.com/marialazara/linux-essentials) · [YouTube](https://www.youtube.com/@marialazaradev)). Aqui é só a minha documentação do que eu fiz e aprendi. Valeu, Maria!
 
 ---
 **Nathan** · saindo do suporte rumo a **Infra Linux e DevOps/SRE** · [GitHub](https://github.com/NathanCyber-Sec)
