@@ -38,7 +38,7 @@ Investigando, descobri que na noite anterior tinham feito uma migração dos dad
 - **Validar uma mudança é testar o dado**, não só ver se o serviço sobe. Foi exatamente isso que deixou o problema passar.
 - **Backup antes de editar e permissão de volta depois.** Se der ruim, desfazer tem que ser fácil.
 
-E uma que eu aprendi sem querer: o `ps aux | grep billing` sempre mostra uma linha a mais, que é o próprio `grep`. Já tinha caído nisso num projeto meu antes. O truque do `grep [b]illing` resolve.
+E uma que eu aprendi sem querer: o `ps aux | grep billing` sempre mostra uma linha a mais, que é o próprio `grep`. Já tinha visto isso acontecer num projeto meu antes. O truque do `grep [b]illing` resolve.
 
 ## Quer fazer o lab também?
 
