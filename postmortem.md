@@ -1,6 +1,6 @@
 # 📋 Postmortem: billing-api rejeitando transações
 
-> Cenário **fictício** do lab. Formato *blameless*: o foco é no processo que falhou, não na pessoa.
+> O cenário é **fictício** (é o lab), mas eu quis treinar escrever um postmortem do jeito que as empresas fazem. Usei o formato *blameless*: o foco é em qual processo falhou, e não em quem errou.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@
 | **Servidor** | `prod-web-01` |
 | **Severidade** | Alta: pagamentos não eram processados |
 | **Estado** | Resolvido com rollback |
-| **Responsável pela investigação** | eu, como DevOps de plantão |
+| **Quem investigou** | eu, no papel de DevOps de plantão |
 
 ## 1. Resumo
 

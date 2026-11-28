@@ -1,6 +1,6 @@
 # 🧭 Runbook: investigar um serviço com problema num servidor Linux
 
-Um roteiro que eu sigo em qualquer servidor desconhecido. Regra número 1: **os primeiros passos só olham, não mudam nada.**
+Montei esse roteiro depois do lab, pensando em usar em qualquer servidor que eu não conheço. A regra que eu mais quero levar: **os primeiros passos só olham, não mudam nada.**
 
 ## 1. Reconhecer o terreno
 ```bash

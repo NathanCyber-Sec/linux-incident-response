@@ -1,5 +1,7 @@
 # 📎 Cola de comandos
 
+Os comandos que eu usei no lab, com as dicas que eu queria ter sabido antes.
+
 ## Reconhecimento
 | Comando | Faz | Dica |
 |---|---|---|
