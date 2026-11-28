@@ -1,4 +1,4 @@
-# 🐧 Linux Incident Response: a billing-api que "funcionava"
+#  Linux Incident Response: a billing-api que "funcionava"
 
 Terminei o lab **[Linux Básico para DevOps](https://github.com/marialazara/linux-essentials)**, da [Maria Lazara](https://www.youtube.com/@marialazaradev), e resolvi documentar tudo do jeito que se faz num incidente de verdade.
 
